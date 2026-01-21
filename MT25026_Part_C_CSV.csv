@@ -1,0 +1,7 @@
+Program+Worker,CPU%,Memory(KB),IO,Time(s)
+programA+cpu,100.25,8704,0.48,5.11
+programA+mem,100,11776,0.48,2.58
+programA+io,1.01,10240,8.48,10.67
+programB+cpu,97.72,8832,0.48,4.76
+programB+mem,50,10880,0.48,1.82
+programB+io,6.56,8960,3.48,12.05
